@@ -1,0 +1,17 @@
+schema_version: 1
+slug: mde-trustworthy-dt
+hardware_target: docker-x86-arm64
+hil_mode: hybrid_edge_teensy41
+required_checks:
+- ssh_host
+optional_checks:
+- arm_none_eabi_gcc
+- arm_none_eabi_size
+- teensy_flasher
+- udev_teensy_rules
+- dialout_group
+- teensy41_usb
+- firmware_source
+notes: A3/A4 SHACL/IDS/PROV-O gates run in Docker; attach Teensy 4.1 USB-CDC edge
+  telemetry node on ubuntu-lab for L3 silicon provenance on Experiment A2 (4-layer
+  drift) & A5 (bounded agency).

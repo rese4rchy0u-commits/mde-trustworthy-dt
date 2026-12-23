@@ -1,0 +1,16 @@
+schema_version: 1
+slug: mde-trustworthy-dt
+title: 'Model-Driven Trustworthy Digital Twins: 4-Layer Drift (A2), Loss-Aware Lineage
+  (A3), SHACL/IDS Gates (A4) & Bounded Agency A0-A3 (A5)'
+objective_id: mde-trustworthy-dt
+hardware_target: docker-x86-arm64
+venue_targets: ACM/IEEE MODELS / IEEE TSE / SoSyM
+default_compute_target: mac-docker
+deliverables:
+- experiment
+- article
+- product
+locked_paths:
+- repo_manifest.yaml
+- specs/
+- tests/locked/
